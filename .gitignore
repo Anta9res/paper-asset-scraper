@@ -1,0 +1,14 @@
+# 采集产物与原始论文（不入库）
+paper.pdf
+paper_text.txt
+pdf_images/
+new_pdf_images/
+tables/
+new_tables/
+images/
+
+# Python
+__pycache__/
+*.pyc
+.idea/
+.cursor/
